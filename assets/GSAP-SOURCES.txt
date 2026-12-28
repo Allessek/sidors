@@ -1,0 +1,2 @@
+GSAP 3.15.1 and ScrollTrigger 3.15.1, original distribution from https://github.com/greensock/GSAP (dist/gsap.min.js, dist/ScrollTrigger.min.js).
+Copyright and license notices preserved in the files. GSAP Standard License: https://gsap.com/standard-license/
